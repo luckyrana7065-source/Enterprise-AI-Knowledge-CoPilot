@@ -1,0 +1,11 @@
+.venv/
+.env
+.env.*
+.chroma/
+feedback.csv
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
