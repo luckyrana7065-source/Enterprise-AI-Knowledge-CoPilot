@@ -1,13 +1,20 @@
-# Acme Company Handbook — Demo Data
+# Company Handbook (Synthetic Demo)
 
-## Remote Work
-Employees may work remotely up to three days per week with manager approval. Teams may define role-specific office schedules based on business needs.
+## Leave and Time Off
 
-## Learning Budget
-Each full-time employee receives an annual learning budget of INR 30,000. The budget may be used for job-relevant courses, certifications, and conferences, subject to the normal approval workflow.
+### Parental Leave
+Eligible full-time employees receive up to 16 weeks of paid parental leave following the birth or adoption of a child. Employees should coordinate planned leave dates with their manager as early as practical.
 
-## Leave Planning
-Employees should submit planned leave through the HR system at least five business days before the start date whenever practical. Urgent leave should be communicated to the manager as soon as possible.
+### Vacation
+Employees should provide their manager with at least 5 business days' notice for planned vacation when possible. Longer periods may require additional coordination with the team.
 
-## Information Security
-Employees must not upload confidential company information to unapproved external AI tools or public file-sharing services. Approved enterprise AI tools may be used according to company security policy.
+## Expense Reimbursement
+
+### Home Internet
+Eligible employees working remotely may claim up to INR 1,500 per month for home internet expenses with valid documentation, subject to company expense policy.
+
+### Local Travel
+Business travel within the city may be reimbursed when it is pre-approved and supported by receipts.
+
+## Workplace Security
+Employees must use company-approved devices and follow security policies when accessing internal systems. Sensitive information must not be stored in personal cloud accounts.

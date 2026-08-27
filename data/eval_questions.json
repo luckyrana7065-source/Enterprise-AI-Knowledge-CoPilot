@@ -1,0 +1,17 @@
+[
+  {
+    "question": "How many paid days of parental leave are available to eligible employees?",
+    "expected_sources": ["company_handbook.md"],
+    "answer_contains": ["16 weeks", "16"]
+  },
+  {
+    "question": "How much notice should employees generally provide for planned leave?",
+    "expected_sources": ["company_handbook.md"],
+    "answer_contains": ["manager", "notice"]
+  },
+  {
+    "question": "What is the reimbursement limit for internet expenses?",
+    "expected_sources": ["company_handbook.md"],
+    "answer_contains": ["1500", "internet"]
+  }
+]
