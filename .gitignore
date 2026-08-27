@@ -1,4 +1,4 @@
-.env
+.env*
 .chroma/
 feedback.csv
 __pycache__/
